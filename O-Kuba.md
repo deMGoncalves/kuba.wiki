@@ -1,4 +1,3 @@
-# O Kuba
 > Simples, pequeno e imperfeito, uma visão além da programação.
 
 <br />
